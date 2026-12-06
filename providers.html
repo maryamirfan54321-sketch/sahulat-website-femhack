@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse sample Sahulat service providers.">
+    <title>Find Providers — SAHULAT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html"><span class="logo-mark">S</span><span>SAHULAT</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a><a class="active" href="providers.html">Providers</a>
+                <a href="my-bookings.html">My Bookings</a><a class="button button-small" href="booking.html">Book
+                    Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="providers-intro">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Providers</span></div>
+                <div class="intro-row">
+                    <div><span class="eyebrow">LOCAL HELP, MADE EASY</span>
+                        <h1>Find Trusted Providers.</h1>
+                        <p>Discover helpful people and services in your area. Browse the demonstrations below to get
+                            started.</p>
+                    </div>
+                    <div class="provider-count"><b>06</b><span>sample providers<br>to explore</span></div>
+                </div>
+                <form class="filter-bar" action="providers.html" method="get">
+                    <label class="filter-field search-field"><span>Search providers</span><input type="search" name="q"
+                            placeholder="Name or service"></label>
+                    <label class="filter-field"><span>Category</span><select name="category">
+                            <option value="">All categories</option>
+                            <option>Home Services</option>
+                            <option>Health</option>
+                            <option>Education</option>
+                        </select></label>
+                    <label class="filter-field"><span>Service area</span><select name="area">
+                            <option value="">All areas</option>
+                            <option>Lahore</option>
+                            <option>Karachi</option>
+                            <option>Islamabad</option>
+                            <option>Rawalpindi</option>
+                        </select></label>
+                    <button class="button filter-button" type="submit">Search <span>→</span></button>
+                </form>
+            </div>
+        </section>
+
+        <section class="providers-list section">
+            <div class="container">
+                <div class="results-heading">
+                    <div>
+                        <h2>Providers near you</h2>
+                        <p>Demonstration listings with example services and pricing.</p>
+                    </div><span class="demo-label"><span></span> Sample listings</span>
+                </div>
+                <div class="provider-grid">
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-green">AR</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Ali Raza</h3>
+                        <p class="service-name">Plumber <span>·</span> Home Services</p>
+                        <div class="provider-meta"><span>⌖ Lahore, Gulberg</span><span class="rating">★ 4.8
+                                <small>(42)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 1,500 <span>/ visit</span></b>
+                        </div><a class="button card-button" href="profile.html">View Profile <span>→</span></a>
+                    </article>
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-blue">SC</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Sara Cleaning Co.</h3>
+                        <p class="service-name">Home Cleaning <span>·</span> Home Services</p>
+                        <div class="provider-meta"><span>⌖ Karachi, Clifton</span><span class="rating">★ 4.9
+                                <small>(36)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 3,000 <span>/ session</span></b>
+                        </div><a class="button card-button" href="profile.html">View Profile <span>→</span></a>
+                    </article>
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-yellow">UE</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Usman Electrician</h3>
+                        <p class="service-name">Electrician <span>·</span> Home Services</p>
+                        <div class="provider-meta"><span>⌖ Islamabad, F-10</span><span class="rating">★ 4.7
+                                <small>(28)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 1,800 <span>/ visit</span></b>
+                        </div><a class="button card-button" href="profile.html">View Profile <span>→</span></a>
+                    </article>
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-pink">HA</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Dr. Hira Ahmed</h3>
+                        <p class="service-name">General Physician <span>·</span> Health</p>
+                        <div class="provider-meta"><span>⌖ Lahore, DHA</span><span class="rating">★ 5.0
+                                <small>(51)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 2,000 <span>/
+                                    consultation</span></b></div><a class="button card-button" href="profile.html">View
+                            Profile <span>→</span></a>
+                    </article>
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-purple">AK</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Ayesha Khan</h3>
+                        <p class="service-name">Math Tutor <span>·</span> Education</p>
+                        <div class="provider-meta"><span>⌖ Rawalpindi, Satellite Town</span><span class="rating">★ 4.9
+                                <small>(19)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 1,200 <span>/ hour</span></b>
+                        </div><a class="button card-button" href="profile.html">View Profile <span>→</span></a>
+                    </article>
+                    <article class="provider-card">
+                        <div class="provider-card-top"><span class="avatar avatar-teal">BF</span><span
+                                class="verified-badge">✓ Verified</span></div>
+                        <h3>Bright Future Tutors</h3>
+                        <p class="service-name">English Tutor <span>·</span> Education</p>
+                        <div class="provider-meta"><span>⌖ Karachi, Gulshan-e-Iqbal</span><span class="rating">★ 4.8
+                                <small>(24)</small></span></div>
+                        <div class="provider-price"><small>Starting from</small><b>PKR 1,000 <span>/ hour</span></b>
+                        </div><a class="button card-button" href="profile.html">View Profile <span>→</span></a>
+                    </article>
+                </div>
+                <p class="demo-note"><span>ⓘ</span> Names, ratings, areas and prices are illustrative demonstration
+                    content, not live service listings.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><a class="logo footer-logo" href="index.html"><span
+                        class="logo-mark">S</span><span>SAHULAT</span></a>
+                <p>One app for everyday services.<br>Making finding local help feel simple.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3><a href="providers.html">Find Providers</a><a href="my-bookings.html">My Bookings</a><a
+                    href="profile.html">Provider Profile</a>
+            </div>
+            <div class="footer-links">
+                <h3>Get started</h3><a href="booking.html">Book a Service</a><a href="providers.html">Browse
+                    Services</a>
+            </div>
+            <div class="footer-contact"><span class="footer-label">HERE FOR EVERYDAY</span>
+                <h3>A little help. A lot of ease.</h3><a class="footer-contact-link" href="providers.html">Find your
+                    provider <span>→</span></a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 SAHULAT. Everyday services, made simple.</span><span>Designed
+                for everyday life in Pakistan <b>♥</b></span></div>
+    </footer>
+</body>
+
+</html>

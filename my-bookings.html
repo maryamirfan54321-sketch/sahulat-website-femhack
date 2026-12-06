@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See sample Sahulat bookings in the booking dashboard.">
+    <title>My Bookings — SAHULAT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html"><span class="logo-mark">S</span><span>SAHULAT</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="providers.html">Providers</a>
+                <a class="active" href="my-bookings.html">My Bookings</a><a class="button button-small"
+                    href="booking.html">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="bookings-page">
+        <section class="bookings-top">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>My Bookings</span></div>
+                <div class="bookings-title-row">
+                    <div><span class="eyebrow">YOUR SERVICES, ALL IN ONE PLACE</span>
+                        <h1>My Bookings.</h1>
+                        <p>Keep track of your service requests and appointments.</p>
+                    </div>
+                    <a class="button new-booking-button" href="providers.html">+ Find a service</a>
+                </div>
+                <div class="summary-grid">
+                    <article class="summary-card"><span class="summary-icon icon-total">▤</span><span><small>Total
+                                bookings</small><b>06</b></span></article>
+                    <article class="summary-card"><span
+                            class="summary-icon icon-pending">◷</span><span><small>Pending</small><b>02</b></span>
+                    </article>
+                    <article class="summary-card"><span
+                            class="summary-icon icon-confirmed">✓</span><span><small>Confirmed</small><b>01</b></span>
+                    </article>
+                    <article class="summary-card"><span
+                            class="summary-icon icon-done">★</span><span><small>Completed</small><b>02</b></span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-list-section">
+            <div class="container">
+                <div class="list-heading">
+                    <div>
+                        <h2>Recent bookings</h2>
+                        <p>Static sample bookings for demonstration purposes.</p>
+                    </div><span class="sample-tag"><span></span> Example data</span>
+                </div>
+                <div class="booking-list">
+                    <article class="booking-item"><span class="booking-avatar avatar-green">AR</span>
+                        <div class="booking-provider">
+                            <h3>Ali Raza</h3>
+                            <p>Plumbing · Home Services</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>18 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>09:00 AM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 1,500</b></div><span
+                            class="status-badge status-pending">Pending</span>
+                    </article>
+                    <article class="booking-item"><span class="booking-avatar avatar-blue">SC</span>
+                        <div class="booking-provider">
+                            <h3>Sara Cleaning Co.</h3>
+                            <p>Home Cleaning · Home Services</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>20 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>12:00 PM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 3,000</b></div><span
+                            class="status-badge status-confirmed">Confirmed</span>
+                    </article>
+                    <article class="booking-item"><span class="booking-avatar avatar-yellow">UE</span>
+                        <div class="booking-provider">
+                            <h3>Usman Electrician</h3>
+                            <p>Electrical repair · Home Services</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>12 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>03:00 PM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 2,200</b></div><span
+                            class="status-badge status-completed">Completed</span>
+                    </article>
+                    <article class="booking-item"><span class="booking-avatar avatar-pink">HA</span>
+                        <div class="booking-provider">
+                            <h3>Dr. Hira Ahmed</h3>
+                            <p>General Physician · Health</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>08 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>05:00 PM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 2,000</b></div><span
+                            class="status-badge status-completed">Completed</span>
+                    </article>
+                    <article class="booking-item"><span class="booking-avatar avatar-purple">AK</span>
+                        <div class="booking-provider">
+                            <h3>Ayesha Khan</h3>
+                            <p>Math tutoring · Education</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>22 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>03:00 PM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 1,200</b></div><span
+                            class="status-badge status-pending">Pending</span>
+                    </article>
+                    <article class="booking-item"><span class="booking-avatar avatar-teal">BF</span>
+                        <div class="booking-provider">
+                            <h3>Bright Future Tutors</h3>
+                            <p>English tutoring · Education</p>
+                        </div>
+                        <div class="booking-detail"><small>Booking date</small><b>05 Dec 2026</b></div>
+                        <div class="booking-detail"><small>Time</small><b>12:00 PM</b></div>
+                        <div class="booking-detail amount-detail"><small>Amount</small><b>PKR 1,000</b></div><span
+                            class="status-badge status-cancelled">Cancelled</span>
+                    </article>
+                </div>
+                <p class="bookings-note"><span>ⓘ</span> These entries are static examples. This HTML/CSS-only demo does
+                    not save or update bookings.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><a class="logo footer-logo" href="index.html"><span
+                        class="logo-mark">S</span><span>SAHULAT</span></a>
+                <p>One app for everyday services.<br>Making finding local help feel simple.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3><a href="providers.html">Find Providers</a><a href="my-bookings.html">My Bookings</a><a
+                    href="profile.html">Provider Profile</a>
+            </div>
+            <div class="footer-links">
+                <h3>Get started</h3><a href="booking.html">Book a Service</a><a href="providers.html">Browse
+                    Services</a>
+            </div>
+            <div class="footer-contact"><span class="footer-label">HERE FOR EVERYDAY</span>
+                <h3>A little help. A lot of ease.</h3><a class="footer-contact-link" href="providers.html">Find your
+                    provider <span>→</span></a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 SAHULAT. Everyday services, made simple.</span><span>Designed
+                for everyday life in Pakistan <b>♥</b></span></div>
+    </footer>
+</body>
+
+</html>

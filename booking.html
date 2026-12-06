@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request an everyday service booking with Sahulat.">
+    <title>Book a Service — SAHULAT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html"><span class="logo-mark">S</span><span>SAHULAT</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="providers.html">Providers</a>
+                <a href="my-bookings.html">My Bookings</a><a class="button button-small" href="booking.html">Book
+                    Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="booking-page">
+        <div class="container">
+            <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><a
+                    href="providers.html">Providers</a><span>/</span><span>Book a service</span></div>
+            <div class="booking-layout">
+                <section class="booking-form-wrap">
+                    <div class="booking-heading"><span class="eyebrow">A FEW DETAILS AND YOU'RE SET</span>
+                        <h1>Book your service.</h1>
+                        <p>Share a few details so your provider knows how to help we will provide good service.</p>
+                    </div>
+                    <form class="booking-form" action="my-bookings.html" method="get">
+                        <div class="form-row">
+                            <label class="form-field"><span>Full name <i>*</i></span><input type="text" name="name"
+                                    placeholder="e.g. Amina Ahmed" autocomplete="name" required></label>
+                            <label class="form-field"><span>Phone number <i>*</i></span><input type="tel" name="phone"
+                                    placeholder="03XX XXXXXXX" autocomplete="tel" pattern="(03[0-9]{9}|[+]92[0-9]{10})"
+                                    required></label>
+                        </div>
+                        <div class="form-row">
+                            <label class="form-field"><span>Service area <i>*</i></span><select name="area" required>
+                                    <option value="" disabled selected>Select your area</option>
+                                    <option>Gulberg, Lahore</option>
+                                    <option>DHA, Lahore</option>
+                                    <option>Clifton, Karachi</option>
+                                    <option>F-10, Islamabad</option>
+                                    <option>Other area</option>
+                                </select></label>
+                            <label class="form-field"><span>Booking date <i>*</i></span><input type="date" name="date"
+                                    required></label>
+                        </div>
+                        <fieldset class="time-fieldset">
+                            <legend>Available time slot <i>*</i></legend>
+                            <div class="time-options">
+                                <label><input type="radio" name="time" value="09:00" required><span>09:00
+                                        AM</span></label>
+                                <label><input type="radio" name="time" value="12:00"><span>12:00 PM</span></label>
+                                <label><input type="radio" name="time" value="15:00"><span>03:00 PM</span></label>
+                                <label><input type="radio" name="time" value="17:00"><span>05:00 PM</span></label>
+                            </div>
+                        </fieldset>
+                        <label class="form-field notes-field"><span>Additional notes
+                                <small>(optional)</small></span><textarea name="notes" rows="4"
+                                placeholder="Tell the provider a little more about what you need..."></textarea></label>
+                        <div class="form-disclaimer"><span>ⓘ</span>
+                            <p>This is a static demo form. Your details won't be submitted or stored.</p>
+                        </div>
+                        <button class="button confirm-button" type="submit">Confirm Booking <span>→</span></button>
+                        <p class="form-terms">By continuing, confirm service details and pricing directly with the
+                            provider.</p>
+                    </form>
+                </section>
+
+                <aside class="booking-sidebar">
+                    <div class="selected-provider">
+                        <span class="eyebrow">YOUR SELECTED PROVIDER</span>
+                        <div class="selected-person"><span class="selected-avatar">AR</span>
+                            <div><b>Ali Raza</b><small>Professional Plumber</small></div>
+                        </div>
+                        <div class="selected-rating"><span>★</span> 4.8 <small>· 42 reviews</small><span
+                                class="selected-verified">✓ Verified</span></div>
+                        <div class="selected-detail"><span>Service category</span><b>Home Services</b></div>
+                        <div class="selected-detail"><span>Estimated starting price</span><b>PKR 1,500 / visit</b></div>
+                        <a class="sidebar-link" href="profile.html">View provider profile <span>→</span></a>
+                    </div>
+                    <div class="booking-help"><span class="help-icon">✓</span>
+                        <div><b>What happens next?</b>
+                            <p>This demo cannot send requests. Confirm availability and price directly with the
+                                provider.</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><a class="logo footer-logo" href="index.html"><span
+                        class="logo-mark">S</span><span>SAHULAT</span></a>
+                <p>One app for everyday services.<br>Making finding local help feel simple.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3><a href="providers.html">Find Providers</a><a href="my-bookings.html">My Bookings</a><a
+                    href="profile.html">Provider Profile</a>
+            </div>
+            <div class="footer-links">
+                <h3>Get started</h3><a href="booking.html">Book a Service</a><a href="providers.html">Browse
+                    Services</a>
+            </div>
+            <div class="footer-contact"><span class="footer-label">HERE FOR EVERYDAY</span>
+                <h3>A little help. A lot of ease.</h3><a class="footer-contact-link" href="providers.html">Find your
+                    provider <span>→</span></a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 SAHULAT. Everyday services, made simple.</span><span>Designed
+                for everyday life in Pakistan <b>♥</b></span></div>
+    </footer>
+</body>
+
+</html>
